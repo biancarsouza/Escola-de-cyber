@@ -428,10 +428,6 @@ Pesquisando um pouco mais sobre PHP, o payload SQL Injection (OR "1"="1") faz a 
 
 ---
 
-### Natas 15
+## Conclusão
 
-Agora nós acharemos a senha para o [nível 16](http://natas16.natas.labs.overthewire.org) dentro do [nível 15](http://natas15.natas.labs.overthewire.org). Para isso, nós acessaremos a página do nível 15 com as seguintes credenciais:
-
-🔑 **Usuário 15:** `natas15`  
-🧩 **Senha 15:** `SdqIqBsFcz3yotlNYErZSZwblkm0lrvx`
-
+Os níveis 0 ao 15 do Natas demonstram como vulnerabilidades web simples podem ser exploradas quando não há validação adequada, quando arquivos e diretórios são expostos ou quando mecanismos de segurança são implementados de forma incompleta. Ao longo dos desafios, foi possível aplicar conceitos fundamentais como inspeção de código-fonte, manipulação de cookies, exploração de path traversal, modificação de cabeçalhos HTTP, codificação/decodificação e interpretação de scripts. Cada Natas reforça a importância da leitura cuidadosa do código e da compreensão dos fluxos de aplicação, já que cada um deles mostra como pequenas falhas podem abrir portas para acessos indevidos — e, de quebra, nos ensina como compreender essas falhas é essencial para desenvolver aplicações mais seguras.
